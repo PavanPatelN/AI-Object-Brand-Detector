@@ -1,0 +1,100 @@
+body, html, #root, .app {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  height: 100%;
+  background: #121212;
+  color: #eee;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: #222;
+  padding: 10px 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.video-container {
+  position: relative;
+  margin: 20px auto;
+  width: 640px;
+  height: 480px;
+  border: 2px solid lime;
+  background-color: black;
+}
+
+.video-element {
+  width: 640px;
+  height: 480px;
+  display: block;
+}
+
+.canvas-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 640px;
+  height: 480px;
+  pointer-events: none;
+}
+
+.parrot-eye {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  background-color: #ff0055;
+  border-radius: 50%;
+  cursor: pointer;
+  color: white;
+  font-size: 2rem;
+  line-height: 50px;
+  text-align: center;
+  user-select: none;
+  transition: transform 0.15s ease;
+  z-index: 9999;
+}
+
+.sidebar {
+  background-color: #222;
+  padding: 15px;
+  max-width: 300px;
+  margin: 0 auto 30px;
+  border-radius: 8px;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+  border-bottom: 1px solid lime;
+  padding-bottom: 8px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 8px 0;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: lime;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+.footer {
+  text-align: center;
+  margin-top: auto;
+  padding: 15px;
+  background-color: #222;
+}
